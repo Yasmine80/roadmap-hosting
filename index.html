@@ -425,6 +425,96 @@
             border: 1px solid rgba(255,255,255,0.1);
         }
 
+        /* Training Block Styles */
+        .training-block {
+            margin-top: 16px;
+            padding-top: 16px;
+            border-top: 1px dashed var(--border-color);
+        }
+
+        .training-title {
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: var(--accent-cyan);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .phase:nth-child(odd) .training-title {
+            justify-content: flex-end;
+        }
+
+        .training-items {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .training-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+            padding: 8px 12px;
+            background: rgba(6, 182, 212, 0.08);
+            border-radius: 8px;
+            border: 1px solid rgba(6, 182, 212, 0.15);
+            transition: all 0.2s ease;
+        }
+
+        .phase:nth-child(odd) .training-item {
+            flex-direction: row-reverse;
+            text-align: right;
+        }
+
+        .training-item:hover {
+            background: rgba(6, 182, 212, 0.12);
+            border-color: rgba(6, 182, 212, 0.3);
+        }
+
+        .training-icon {
+            font-size: 14px;
+        }
+
+        .training-duration {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.65rem;
+            padding: 2px 6px;
+            border-radius: 4px;
+            background: rgba(6, 182, 212, 0.2);
+            color: var(--accent-cyan);
+            margin-left: auto;
+        }
+
+        .phase:nth-child(odd) .training-duration {
+            margin-left: 0;
+            margin-right: auto;
+        }
+
+        @media (max-width: 900px) {
+            .training-title,
+            .phase:nth-child(odd) .training-title {
+                justify-content: flex-start !important;
+            }
+
+            .training-item,
+            .phase:nth-child(odd) .training-item {
+                flex-direction: row !important;
+                text-align: left !important;
+            }
+
+            .training-duration,
+            .phase:nth-child(odd) .training-duration {
+                margin-left: auto !important;
+                margin-right: 0 !important;
+            }
+        }
+
         .summary-section {
             margin-top: 80px;
             text-align: center;
@@ -606,6 +696,28 @@
                                 <span class="deliverable-tag">Taxes Configured ✓</span>
                             </div>
                         </div>
+
+                        <div class="training-block">
+                            <div class="training-title">🎓 Training Required</div>
+                            <div class="training-items">
+                                <div class="training-item">
+                                    <span class="training-icon">📚</span>
+                                    <span>Basic Transactions and setup</span>
+                                    <span class="training-duration">1 hr</span>
+                                </div>
+                                <div class="training-item">
+                                    <span class="training-icon">📚</span>
+                                    <span>Assets & Deferred expense</span>
+                                    <span class="training-duration">1 hr</span>
+                                </div>
+                                <div class="training-item">
+                                    <span class="training-icon">📚</span>
+                                    <span>Reporting and audit</span>
+                                    <span class="training-duration">1 hr</span>
+                                </div>
+
+                            </div>
+                        </div>
                     </div>
                 </div>
                 <div class="phase-marker">1</div>
@@ -658,6 +770,24 @@
                                 <span class="deliverable-tag">3-Way Match ✓</span>
                             </div>
                         </div>
+
+                        <div class="training-block">
+                            <div class="training-title">🎓 Training Required</div>
+                            <div class="training-items">
+                                <div class="training-item">
+                                    <span class="training-icon">📚</span>
+                                    <span>Purchase Management for normal user</span>
+                                    <span class="training-duration">1.5 hrs</span>
+                                </div>
+                                <div class="training-item">
+                                    <span class="training-icon">📚</span>
+                                    <span>Purchase for Procurement</span>
+                                    <span class="training-duration">1 hr</span>
+                                </div>
+
+
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -704,6 +834,20 @@
                                 <span class="deliverable-tag">Approval Flow ✓</span>
                                 <span class="deliverable-tag">Mobile Ready ✓</span>
                                 <span class="deliverable-tag">Auto-Post JE ✓</span>
+                            </div>
+                        </div>
+
+                        <div class="training-block">
+                            <div class="training-title">🎓 Training Required</div>
+                            <div class="training-items">
+                                <div class="training-item">
+                                    <span class="training-icon">📚</span>
+                                    <span>Expense & Travel Management</span>
+                                    <span class="training-duration">1.5 hrs</span>
+                                </div>
+
+
+
                             </div>
                         </div>
                     </div>
@@ -758,6 +902,20 @@
                                 <span class="deliverable-tag">Payment Gateway ✓</span>
                             </div>
                         </div>
+
+                        <div class="training-block">
+                            <div class="training-title">🎓 Training Required</div>
+                            <div class="training-items">
+                                <div class="training-item">
+                                    <span class="training-icon">📚</span>
+                                    <span>Sales Management</span>
+                                    <span class="training-duration">1 hr</span>
+                                </div>
+
+
+
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -804,6 +962,32 @@
                                 <span class="deliverable-tag">Work Centers Live ✓</span>
                                 <span class="deliverable-tag">QC Points Set ✓</span>
                                 <span class="deliverable-tag">Maintenance Schedule ✓</span>
+                            </div>
+                        </div>
+
+                        <div class="training-block">
+                            <div class="training-title">🎓 Training Required</div>
+                            <div class="training-items">
+                                <div class="training-item">
+                                    <span class="training-icon">📚</span>
+                                    <span>Bill of Materials & Routing Setup</span>
+                                    <span class="training-duration">1 hr</span>
+                                </div>
+                                <div class="training-item">
+                                    <span class="training-icon">📚</span>
+                                    <span>Manufacturing Orders & Work Orders</span>
+                                    <span class="training-duration">0.5 hr</span>
+                                </div>
+                                <div class="training-item">
+                                    <span class="training-icon">📚</span>
+                                    <span>Quality Control Points & Alerts</span>
+                                    <span class="training-duration">1 hr</span>
+                                </div>
+                                <div class="training-item">
+                                    <span class="training-icon">📚</span>
+                                    <span>Equipment & Maintenance Scheduling</span>
+                                    <span class="training-duration">1 hr</span>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -856,6 +1040,32 @@
                                 <span class="deliverable-tag">Employees Imported ✓</span>
                                 <span class="deliverable-tag">Leave Policy Set ✓</span>
                                 <span class="deliverable-tag">Attendance Active ✓</span>
+                            </div>
+                        </div>
+
+                        <div class="training-block">
+                            <div class="training-title">🎓 Training Required</div>
+                            <div class="training-items">
+                                <div class="training-item">
+                                    <span class="training-icon">📚</span>
+                                    <span>Organization & Employee Setup</span>
+                                    <span class="training-duration">1.5 hrs</span>
+                                </div>
+                                <div class="training-item">
+                                    <span class="training-icon">📚</span>
+                                    <span>Time Off & Leave Management</span>
+                                    <span class="training-duration">1.5 hrs</span>
+                                </div>
+                                <div class="training-item">
+                                    <span class="training-icon">📚</span>
+                                    <span>Attendance & Overtime Tracking</span>
+                                    <span class="training-duration">1 hr</span>
+                                </div>
+                                <div class="training-item">
+                                    <span class="training-icon">📚</span>
+                                    <span>Recruitment Pipeline & Hiring</span>
+                                    <span class="training-duration">1.5 hrs</span>
+                                </div>
                             </div>
                         </div>
                     </div>
